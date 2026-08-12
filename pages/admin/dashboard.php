@@ -127,9 +127,7 @@ $total_applications = mysqli_num_rows($app_query);
 
 <div class="container mt-5">
 
-    <h1 class="text-center fw-bold mb-5">
-        Admin Dashboard
-    </h1>
+    <h1 class="text-center fw-bold mb-5">Admin Dashboard</h1>
 
     <div class="row">
 
